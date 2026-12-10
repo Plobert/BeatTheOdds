@@ -1,0 +1,503 @@
+[gd_scene format=3 uid="uid://diargy5xqragl"]
+
+[ext_resource type="Script" uid="uid://blbrihtux2wth" path="res://scene/main_scene.gd" id="1_ww1vo"]
+[ext_resource type="Texture2D" uid="uid://bleaq3l3n7ism" path="res://assets/image-removebg-preview (1).png" id="2_ww1vo"]
+[ext_resource type="Texture2D" uid="uid://dqjs8i2jb6tll" path="res://assets/clicker.png" id="4_2op0n"]
+[ext_resource type="Texture2D" uid="uid://chmrljjfnvndu" path="res://assets/gold labe moneyl-export.png" id="5_pyr4o"]
+[ext_resource type="Texture2D" uid="uid://dt271nvav4w3l" path="res://assets/background.png" id="5_so8pc"]
+[ext_resource type="AudioStream" uid="uid://c6g5w3ui357lv" path="res://assets/clickersound.mp3" id="6_so8pc"]
+[ext_resource type="Texture2D" uid="uid://c34gfjkf28jyk" path="res://assets/tooltip icon.png" id="7_kql8w"]
+[ext_resource type="Texture2D" uid="uid://36nh1pkcrn0s" path="res://assets/ban.png" id="8_8eki0"]
+[ext_resource type="Texture2D" uid="uid://ceouo3m1c48vf" path="res://assets/boldlabel.png" id="9_6k1xw"]
+[ext_resource type="Script" uid="uid://caqp7526y88o1" path="res://scene/beginend.gd" id="10_mxtan"]
+[ext_resource type="Script" uid="uid://cey0amm333w5i" path="res://scene/timer.gd" id="11_mxtan"]
+[ext_resource type="Texture2D" uid="uid://esp1wdm6ekd" path="res://assets/BLACKRED-Sheet.png" id="12_h8ual"]
+[ext_resource type="Texture2D" uid="uid://q7sn4x0sukf0" path="res://assets/anotherlabel.png" id="13_d77xf"]
+[ext_resource type="Texture2D" uid="uid://dd5kspsu8t8g2" path="res://assets/modelabel.png" id="14_4qimq"]
+[ext_resource type="Texture2D" uid="uid://b6phdjeolqfpw" path="res://assets/Upgradev2.png" id="15_8a8ys"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_3ddp3"]
+font_size = 24
+
+[sub_resource type="LabelSettings" id="LabelSettings_1g0yr"]
+font_size = 24
+
+[sub_resource type="LabelSettings" id="LabelSettings_8a8ys"]
+line_spacing = 2.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_t6sap"]
+font_size = 22
+font_color = Color(0.9940433, 0.76509905, 0.30627608, 1)
+outline_size = 2
+outline_color = Color(0.7705027, 0.6460032, 1.1551381e-06, 1)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_f4arn"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jeenf"]
+font_size = 20
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d77xf"]
+atlas = ExtResource("12_h8ual")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4qimq"]
+atlas = ExtResource("12_h8ual")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8a8ys"]
+atlas = ExtResource("12_h8ual")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jeenf"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d77xf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4qimq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8a8ys")
+}],
+"loop": 1,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4qimq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_8a8ys"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rcpn8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s6gyo"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4c1gt"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_t6sap"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jeenf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_44wrv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ouqeh"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_bqmd1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6doei"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5iibr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_11h7g"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_m8fhb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5dacb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_3mr1w"]
+
+[node name="Node2D" type="Node2D" unique_id=1923138718]
+script = ExtResource("1_ww1vo")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=474686116]
+
+[node name="money" type="Label" parent="." unique_id=1857515896]
+top_level = true
+z_index = 31
+offset_left = 227.0
+offset_top = -278.0
+offset_right = 518.0
+offset_bottom = -243.0
+label_settings = SubResource("LabelSettings_3ddp3")
+horizontal_alignment = 1
+
+[node name="amount gambled" type="LineEdit" parent="." unique_id=654592207]
+offset_left = -25.0
+offset_top = 223.0
+offset_right = 155.0
+offset_bottom = 261.0
+
+[node name="whatnumber" type="LineEdit" parent="." unique_id=2007790097]
+offset_left = -267.0
+offset_top = 238.0
+offset_right = -181.0
+offset_bottom = 263.0
+theme_override_font_sizes/font_size = 12
+
+[node name="spin" type="Button" parent="." unique_id=697593199]
+offset_left = -21.0
+offset_top = 111.0
+offset_right = 114.0
+offset_bottom = 142.0
+text = "SPIN!"
+
+[node name="win_lose" type="Label" parent="." unique_id=1789156629]
+z_index = 10
+offset_left = -189.0
+offset_top = -281.0
+offset_right = -149.0
+offset_bottom = -247.0
+label_settings = SubResource("LabelSettings_1g0yr")
+
+[node name="gambletype changer" type="Button" parent="." unique_id=430563302]
+z_index = -1
+offset_left = -259.0
+offset_top = 141.0
+offset_right = -141.0
+offset_bottom = 166.0
+theme_override_font_sizes/font_size = 12
+text = "Change mode"
+
+[node name="gambletypereadout" type="Label" parent="." unique_id=1072296151]
+z_index = -1
+offset_left = -307.0
+offset_top = 196.0
+offset_right = -93.0
+offset_bottom = 219.0
+
+[node name="realamount" type="Label" parent="." unique_id=924342493]
+offset_left = -5.0
+offset_top = 179.0
+offset_right = 135.0
+offset_bottom = 212.0
+
+[node name="realnumber" type="Label" parent="." unique_id=778688700]
+offset_left = -143.0
+offset_top = 238.0
+offset_right = -115.0
+offset_bottom = 261.0
+label_settings = SubResource("LabelSettings_8a8ys")
+vertical_alignment = 1
+
+[node name="spinny" type="Sprite2D" parent="." unique_id=1759950098]
+position = Vector2(39.449993, -61.799995)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("2_ww1vo")
+
+[node name="deposit" type="LineEdit" parent="." unique_id=2117453549]
+offset_left = 292.0
+offset_top = 164.0
+offset_right = 360.5
+offset_bottom = 195.0
+
+[node name="withdraw" type="LineEdit" parent="." unique_id=735285133]
+offset_left = 416.0
+offset_top = 158.0
+offset_right = 484.5
+offset_bottom = 189.0
+
+[node name="depositbutton" type="Button" parent="." unique_id=903104176]
+offset_left = 290.0
+offset_top = 94.0
+offset_right = 356.0
+offset_bottom = 125.0
+text = "deposit"
+
+[node name="withdrawbutton" type="Button" parent="." unique_id=436431341]
+offset_left = 409.0
+offset_top = 90.0
+offset_right = 491.0
+offset_bottom = 121.0
+text = "withdraw"
+
+[node name="depositamount" type="Label" parent="." unique_id=1572783652]
+offset_left = 303.0
+offset_top = 133.0
+offset_right = 343.0
+offset_bottom = 156.0
+
+[node name="withdrawamount" type="Label" parent="." unique_id=2115713604]
+offset_left = 429.0
+offset_top = 126.0
+offset_right = 469.0
+offset_bottom = 149.0
+
+[node name="balance" type="Label" parent="." unique_id=1857845427]
+z_index = 10
+offset_left = 334.0
+offset_top = -32.0
+offset_right = 452.0
+offset_bottom = 16.0
+label_settings = SubResource("LabelSettings_t6sap")
+
+[node name="upgrade" type="Button" parent="." unique_id=417312124]
+offset_left = 278.0
+offset_top = 242.0
+offset_right = 507.0
+offset_bottom = 278.0
+
+[node name="upgrade amount" type="Button" parent="." unique_id=1087718145]
+offset_left = -512.0
+offset_top = -30.0
+offset_right = -299.0
+offset_bottom = 85.0
+text = "Upgrade Interest amount!
+increases by 0.1 X
+Currently 0.2 X balance
+Cost: $20"
+
+[node name="upgrade chance" type="Button" parent="." unique_id=530360824]
+offset_left = -511.99997
+offset_top = 89.0
+offset_right = -308.99997
+offset_bottom = 166.0
+text = "Upgrade Interest chance!
+Chance + 2%
+Current Chance is 2%
+Cost: $15"
+
+[node name="beg" type="Button" parent="." unique_id=1746262628]
+offset_left = -481.0
+offset_top = 243.0
+offset_right = -351.0
+offset_bottom = 274.0
+text = "Beg for a dollar"
+icon = SubResource("ViewportTexture_f4arn")
+
+[node name="Clicker" type="Sprite2D" parent="." unique_id=1400280569]
+position = Vector2(213.975, -57.274994)
+scale = Vector2(5.3781257, 4.4656253)
+texture = ExtResource("4_2op0n")
+
+[node name="GoldLabeMoneylExport" type="Sprite2D" parent="." unique_id=1953285349]
+show_behind_parent = true
+top_level = true
+position = Vector2(372, -264)
+scale = Vector2(6.5703125, 3.8750002)
+texture = ExtResource("5_pyr4o")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=103226941]
+show_behind_parent = true
+z_index = -10
+position = Vector2(-1.1920929e-07, 1.9073486e-06)
+scale = Vector2(8.999999, 5.0507813)
+texture = ExtResource("5_so8pc")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1418330836]
+stream = ExtResource("6_so8pc")
+
+[node name="Ban" type="Sprite2D" parent="." unique_id=1393715902]
+z_index = -7
+position = Vector2(387, 38)
+scale = Vector2(1.984375, 1.9179688)
+texture = ExtResource("8_8eki0")
+
+[node name="beginend" type="Sprite2D" parent="." unique_id=421991095]
+z_index = 4095
+position = Vector2(-0.5000001, -0.499983)
+scale = Vector2(4.4960938, 5.0390625)
+texture = ExtResource("9_6k1xw")
+script = ExtResource("10_mxtan")
+
+[node name="Button" type="Button" parent="beginend" unique_id=183160359]
+offset_left = 21.907906
+offset_top = 18.951937
+offset_right = 113.328415
+offset_bottom = 49.951935
+text = "Continue!"
+
+[node name="begin end" type="Label" parent="." unique_id=1790653557]
+z_index = 4096
+offset_left = -512.0
+offset_top = -237.0
+offset_right = 501.0
+offset_bottom = 271.0
+label_settings = SubResource("LabelSettings_jeenf")
+
+[node name="Timer" type="Timer" parent="." unique_id=585159606]
+autostart = true
+script = ExtResource("11_mxtan")
+
+[node name="speed slider" type="HSlider" parent="." unique_id=1244268220]
+offset_left = -488.0
+offset_top = -227.0
+offset_right = -320.0
+offset_bottom = -211.0
+min_value = 0.5
+max_value = 5.0
+step = 0.1
+value = 1.0
+tick_count = 5
+
+[node name="speed unlock" type="Button" parent="." unique_id=692237181]
+offset_left = -505.0
+offset_top = -199.0
+offset_right = -291.0
+offset_bottom = -163.0
+text = "Unlock time manipulation!
+($50)"
+
+[node name="pacereadout" type="Label" parent="." unique_id=1709608177]
+offset_left = -491.0
+offset_top = -272.0
+offset_right = -302.0
+offset_bottom = -241.0
+text = "Current game speed is: 1.0"
+
+[node name="typeshower" type="AnimatedSprite2D" parent="." unique_id=464772141]
+z_index = -1
+position = Vector2(-201.5, 50)
+scale = Vector2(2.796875, 2.65625)
+sprite_frames = SubResource("SpriteFrames_jeenf")
+animation = &"new_animation"
+
+[node name="testinglabel" type="Label" parent="." unique_id=167483983]
+visible = false
+offset_left = -168.0
+offset_top = 222.0
+offset_right = -128.0
+offset_bottom = 245.0
+text = "123 abc ABC"
+
+[node name="testing button" type="Button" parent="." unique_id=1920229]
+visible = false
+offset_left = 11.0
+offset_top = -86.0
+offset_right = 19.0
+offset_bottom = -78.0
+
+[node name="increaseodds" type="Button" parent="." unique_id=76971660]
+offset_left = -508.0
+offset_top = -136.0
+offset_right = -290.0
+offset_bottom = -70.0
+text = "Upgrade Payout! 
+Increases the amount you win by 10%! 
+ For the low cost of  $50
+Current multiplier is 1.00"
+
+[node name="Anotherlabel" type="Sprite2D" parent="." unique_id=962712740]
+z_index = -3
+position = Vector2(65, 213)
+scale = Vector2(4.6835938, 2.1523438)
+texture = ExtResource("13_d77xf")
+
+[node name="Modelabel" type="Sprite2D" parent="." unique_id=86781083]
+z_index = -5
+position = Vector2(-200.00002, 205)
+scale = Vector2(3.4511724, 2.2558594)
+texture = ExtResource("14_4qimq")
+
+[node name="Boldlabel" type="Sprite2D" parent="." unique_id=366278594]
+z_index = -1
+position = Vector2(-397, -242)
+texture = ExtResource("9_6k1xw")
+
+[node name="toooltipamount" type="Button" parent="." unique_id=2072934053]
+offset_left = -77.0
+offset_top = 254.0
+offset_right = -53.0
+offset_bottom = 278.0
+tooltip_text = "Controls the amount you are currently betting"
+theme_override_styles/normal = SubResource("StyleBoxEmpty_4qimq")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_8a8ys")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_rcpn8")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_s6gyo")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4c1gt")
+icon = ExtResource("7_kql8w")
+
+[node name="tooltipmode" type="Button" parent="." unique_id=2142617988]
+offset_left = -306.0
+offset_top = 253.0
+offset_right = -282.0
+offset_bottom = 277.0
+tooltip_text = "top button changes what gambling mode you are in.
+Bottom input controls where you are betting."
+theme_override_styles/normal = SubResource("StyleBoxEmpty_t6sap")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_jeenf")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_44wrv")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_ouqeh")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_bqmd1")
+icon = ExtResource("7_kql8w")
+
+[node name="talking pixel" type="Button" parent="." unique_id=2052349813]
+offset_left = -530.0
+offset_top = -323.0
+offset_right = -522.0
+offset_bottom = -315.0
+tooltip_text = "You found a talking pixel!  :3"
+theme_override_styles/normal = SubResource("StyleBoxEmpty_6doei")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_5iibr")
+
+[node name="MAX" type="Button" parent="." unique_id=1697611152]
+offset_left = 162.0
+offset_top = 207.0
+offset_right = 203.0
+offset_bottom = 233.0
+theme_override_font_sizes/font_size = 13
+text = "MAX!"
+
+[node name="interest" type="Label" parent="." unique_id=1156697488]
+offset_left = 267.0
+offset_top = 10.0
+offset_right = 511.0
+offset_bottom = 33.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+
+[node name="Upgrade toggle" type="Button" parent="." unique_id=1508256034]
+offset_left = -451.0
+offset_top = 200.0
+offset_right = -387.0
+offset_bottom = 232.0
+theme_override_icons/icon = ExtResource("15_8a8ys")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_11h7g")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_m8fhb")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_5dacb")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_3mr1w")
+
+[node name="Sprite2D" type="Sprite2D" parent="Upgrade toggle" unique_id=238828116]
+position = Vector2(32, 16)
+scale = Vector2(1.390625, 1.4375)
+texture = ExtResource("15_8a8ys")
+
+[node name="upgradebackground" type="Sprite2D" parent="." unique_id=1332005433]
+z_index = -1
+position = Vector2(-339, 33.00001)
+scale = Vector2(3.125, 3.0156255)
+texture = ExtResource("5_so8pc")
+
+[node name="maximum" type="Label" parent="." unique_id=1033393778]
+offset_left = 282.0
+offset_top = 204.0
+offset_right = 322.0
+offset_bottom = 227.0
+
+[node name="minimum" type="Label" parent="." unique_id=864138194]
+offset_left = 412.0
+offset_top = 205.0
+offset_right = 452.0
+offset_bottom = 228.0
+
+[node name="add10" type="Button" parent="." unique_id=2115528948]
+offset_left = 163.0
+offset_top = 236.0
+offset_right = 204.0
+offset_bottom = 267.0
+tooltip_text = "makes it 10% of networth
+WILL TAKE MONEY FROM BANK"
+text = "10%"
+
+[connection signal="text_changed" from="amount gambled" to="." method="_on_line_edit_text_amount_changed"]
+[connection signal="text_changed" from="whatnumber" to="." method="_on_whatnumber_text_changed"]
+[connection signal="pressed" from="spin" to="." method="_on_spinbutton_pressed"]
+[connection signal="pressed" from="gambletype changer" to="." method="_on_gambletype_changer_pressed"]
+[connection signal="text_changed" from="deposit" to="." method="_on_deposit_text_changed"]
+[connection signal="text_changed" from="withdraw" to="." method="_on_withdraw_text_changed"]
+[connection signal="pressed" from="depositbutton" to="." method="_on_depositbutton_pressed"]
+[connection signal="pressed" from="withdrawbutton" to="." method="_on_withdrawbutton_pressed"]
+[connection signal="pressed" from="upgrade" to="." method="_on_upgrade_pressed"]
+[connection signal="pressed" from="upgrade amount" to="." method="_on_upgrade_amount_pressed"]
+[connection signal="pressed" from="upgrade chance" to="." method="_on_upgrade_chance_pressed"]
+[connection signal="pressed" from="beg" to="." method="_on_beg_pressed"]
+[connection signal="pressed" from="beginend/Button" to="beginend" method="_on_button_pressed"]
+[connection signal="timeout" from="Timer" to="Timer" method="_on_timeout"]
+[connection signal="value_changed" from="speed slider" to="." method="_on_speed_slider_value_changed"]
+[connection signal="pressed" from="speed unlock" to="." method="_on_speed_unlock_pressed"]
+[connection signal="pressed" from="testing button" to="." method="_on_testing_button_pressed"]
+[connection signal="pressed" from="increaseodds" to="." method="_on_increaseodds_pressed"]
+[connection signal="pressed" from="MAX" to="." method="_on_MAX_pressed"]
+[connection signal="pressed" from="Upgrade toggle" to="." method="_on_upgrade_toggle_pressed"]
+[connection signal="pressed" from="add10" to="." method="_on_add_10_pressed"]
