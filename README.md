@@ -10,7 +10,8 @@ Screenshots
 ![Roulette](images/roulette.png)
 
 ![Banking](images/banking.png)
-![Banking](images/upgrades.png)
+
+![Upgrades](images/upgrades.png)
 
 Roulette
 
