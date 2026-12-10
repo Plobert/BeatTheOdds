@@ -3,6 +3,13 @@ Beat The Odds
 Beat The Odds is a 2D incremental game built around roulette, gambling, and probability.
 
 Your goal is to reach $2,000 in the shortest amount of time possible. Gamble, win, lose, purchase upgrades, and gradually shift the odds in your favor.
+Screenshots
+
+![Main Menu](images/main_menu.png)
+
+![Roulette](images/roulette.png)
+
+![Banking](images/banking.png)
 Roulette
 
 The roulette wheel features three betting modes.
