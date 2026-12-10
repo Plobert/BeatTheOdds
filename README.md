@@ -10,6 +10,8 @@ Screenshots
 ![Roulette](images/roulette.png)
 
 ![Banking](images/banking.png)
+![Banking](images/upgrades.png)
+
 Roulette
 
 The roulette wheel features three betting modes.
